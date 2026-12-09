@@ -18,4 +18,15 @@ The live site presents Oentrix Store as a premium scripts and digital products m
 
 [https://store.oentrix.com](https://store.oentrix.com)
 
+## Repository structure
+
+- `README.md` — project overview and links
+- `index.html` — simple landing page for this website
+- `style.css` — landing page styles
+- `script.js` — small landing page interactions
+
+## Contact
+
+Support: [support@oentrix.com](mailto:support@oentrix.com)
+
 Maintained by [Oentrix](https://oentrix.com).
